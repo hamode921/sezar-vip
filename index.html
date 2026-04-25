@@ -21,7 +21,6 @@
         .sezar-brand .sub-text { font-size: 28px; font-weight: bold; color: var(--gold); text-shadow: 0 0 15px rgba(251, 191, 36, 0.5); }
         .search-input { background: #1a1a1a; border: 1px solid #333; color: #fff; padding: 18px; width: 95%; border-radius: 15px; font-size: 16px; outline: none; text-align: center; margin-bottom: 30px; }
         .coin-item { background: #080808; border: 1px solid #222; padding: 15px; border-radius: 15px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
-        .coin-type { font-size: 9px; padding: 2px 5px; border-radius: 3px; margin-right: 5px; }
         #radar-ui { display: none; width: 100%; max-width: 450px; padding-bottom: 80px; position: relative; }
         .header { border: 1px solid var(--gold); padding: 5px; text-align: center; margin-bottom: 15px; border-radius: 5px; position: relative; }
         .back-btn { position: absolute; left: 8px; top: 8px; background: var(--gold); color: #000; border: none; padding: 4px 10px; border-radius: 4px; font-size: 10px; font-weight: bold; cursor: pointer; }
@@ -35,36 +34,20 @@
         #buy-sell-per { text-align:center; font-weight:bold; margin-bottom:10px; font-size: 14px; }
         #power-bar { text-align:center; margin-bottom:20px; display: flex; justify-content: center; gap: 4px; }
         .ball { width: 12px; height: 12px; border-radius: 50%; }
-
         .whale-live-box { background: rgba(8, 8, 8, 0.9); border: 1px solid var(--gold); border-radius: 10px; padding: 12px; margin: 15px 0; display: flex; justify-content: space-between; align-items: center; }
         .whale-col { flex: 1; text-align: center; }
-        .whale-label { font-size: 8px; color: #888; margin-bottom: 4px; }
+        .whale-label { font-size: 8px; color: #888; }
         .whale-val { font-size: 14px; font-weight: bold; }
-        .whale-sub { font-size: 9px; margin-top: 2px; }
-
         .row { display: flex; justify-content: space-between; padding: 12px 5px; border-bottom: 1px solid #111; font-size: 13px; font-weight: bold; }
-        .ice-card { background: var(--card); border: 1px solid var(--ghost); padding: 15px; border-radius: 12px; margin-top: 20px; width: 100%; box-sizing: border-box; }
         .ai-signal-box { background: linear-gradient(45deg, #080808, #111); border: 1px double var(--gold); border-radius: 10px; padding: 15px; margin: 15px 0; text-align: center; }
-        #ai-decision { font-size: 18px; font-weight: 900; margin: 5px 0; }
-        .ai-meta { display: flex; justify-content: space-around; font-size: 10px; color: #888; margin-top: 5px; }
-        #sig-box { text-align: center; font-weight: bold; padding: 15px; margin-top: 30px; border-radius: 5px; font-size: 16px; }
-        .sig-bullish { background: #064e3b; color: #22c55e; border: 1px solid #22c55e; }
-        .sig-bearish { background: #450a0a; color: #ef4444; border: 1px solid #ef4444; }
-        
         .nav-tabs { display: flex; gap: 5px; width: 95%; margin-bottom: 20px; flex-wrap: wrap; }
         .tab-btn { flex: 1; min-width: 80px; padding: 10px 5px; border-radius: 8px; border: 1px solid var(--gold); background: #000; color: var(--gold); font-weight: bold; cursor: pointer; font-size: 11px; }
         .tab-btn.active { background: var(--gold) !important; color: #000 !important; border: 1px solid var(--gold) !important; }
-
-        .scan-item { background: #080808; border: 1px solid #222; padding: 15px; border-radius: 15px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; transition: 0.3s; }
-        .hunt-tag { background: rgba(34, 197, 94, 0.1); color: var(--green); border: 1px solid var(--green); font-size: 9px; padding: 2px 6px; border-radius: 4px; font-weight: 900; margin-left: 5px; }
-        .dump-tag { background: rgba(239, 68, 68, 0.1); color: var(--red); border: 1px solid var(--red); font-size: 9px; padding: 2px 6px; border-radius: 4px; font-weight: 900; margin-left: 5px; }
-        .alpha-tag { background: rgba(251, 191, 36, 0.1); color: var(--alpha); border: 1px solid var(--alpha); font-size: 9px; padding: 2px 6px; border-radius: 4px; font-weight: 900; margin-left: 5px; }
-        .whale-alert { border-color: var(--gold) !important; box-shadow: 0 0 15px rgba(251, 191, 36, 0.2); }
+        .scan-item { background: #080808; border: 1px solid #222; padding: 15px; border-radius: 15px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; }
         .contact-dev { position: fixed; bottom: 0; left: 0; width: 100%; background: rgba(0,0,0,0.9); padding: 15px 0; display: flex; justify-content: space-around; border-top: 1px solid #222; z-index: 100; }
         .contact-dev a { color: var(--gold); text-decoration: none; font-size: 11px; border: 1px solid var(--gold); padding: 8px 16px; border-radius: 5px; font-weight: bold; }
-
-        @keyframes blink-gold { 0% { border-color: var(--gold); box-shadow: 0 0 12px var(--gold); } 50% { border-color: #555; box-shadow: none; } 100% { border-color: var(--gold); box-shadow: 0 0 12px var(--gold); } }
-        .blink-border { animation: blink-gold 0.6s infinite; border-width: 2px !important; }
+        .sig-bullish { background: #064e3b; color: #22c55e; border: 1px solid #22c55e; }
+        .sig-bearish { background: #450a0a; color: #ef4444; border: 1px solid #ef4444; }
     </style>
 </head>
 <body onload="checkAuth()">
@@ -72,24 +55,10 @@
     <div id="zoom-container">
         <div id="auth-screen" class="lock-box">
             <div style="color:var(--gold); font-weight:bold; margin-bottom:20px;">🔒 تفعيل SEZAR-PHANTOM PRO</div>
-            <div class="secure-note">هذا الرمز يعمل على جهاز واحد فقط</div>
             <input type="password" id="pass-key" class="pass" placeholder="•••••">
             <button onclick="activate()" class="login-btn">تسجيل دخول</button>
-            <div id="error-msg" style="color: var(--red); font-size: 12px; margin-top: 10px; display: none; font-weight: bold;"></div>
+            <div id="error-msg" style="color: var(--red); font-size: 12px; margin-top: 10px; display: none;"></div>
         </div>
-
-        <div id="alpha-screen">
-            <div class="sezar-brand"><span class="sub-text" style="color:var(--gold);">ALPHA WEB3</span></div>
-            <div class="nav-tabs">
-                <button class="tab-btn active" onclick="switchTab('alpha')">🪐 ألفا Web3</button>
-                <button class="tab-btn" onclick="switchTab('search')">🔍 بحث</button>
-                <button class="tab-btn" onclick="switchTab('scanner')">🛰️ القناص (ميم)</button>
-                <button class="tab-btn" onclick="switchTab('whale-hunt')">🐋 صيد الحيتان</button>
-                <button class="tab-btn" onclick="switchTab('pump-dump')" style="border-color: var(--red); color: var(--red);">🌋 PUMP/DUMP</button>
-            </div>
-            <div id="alpha-list"></div>
-        </div>
-
         <div id="search-screen">
             <div class="sezar-brand"><span class="sub-text">「 SEZAR-PHANTOM 」</span></div>
             <div class="nav-tabs">
@@ -102,116 +71,72 @@
             <input type="text" class="search-input" id="search-input" placeholder="🔍 ابحث..." oninput="searchCoins()">
             <div id="results-list"></div>
         </div>
-
+        <div id="alpha-screen"><div id="alpha-list"></div></div>
         <div id="scanner-screen"><div id="scanner-list"></div></div>
         <div id="whale-hunt-screen"><div id="whale-hunt-list"></div></div>
         <div id="pump-dump-screen"><div id="pump-dump-list"></div></div>
-
         <div id="radar-ui">
-            <div class="header">
-                <button class="back-btn" onclick="goBack()">🔙 رجوع</button>
-                <h2 id="radar-title">「 SEZAR-PHANTOM 」</h2>
-                <p id="current-coin-name" style="font-size:11px; margin:0;">[ BTCUSDT ]</p>
-            </div>
+            <div class="header"><button class="back-btn" onclick="goBack()">🔙 رجوع</button><h2 id="radar-title">「 SEZAR-PHANTOM 」</h2><p id="current-coin-name" style="font-size:11px; margin:0;"></p></div>
             <div class="price-box" id="coin-price">Loading...</div>
             <div id="chart-container">
-                <iframe id="chart-frame" src=""></iframe>
+                <iframe id="chart-frame" style="width:100%; height:100%; border:none;"></iframe>
                 <div id="sell-wall-line" class="chart-wall-line" style="background: var(--red); display: none;"><span class="wall-label" style="color: var(--red);">SELL: <span id="sw-vol"></span></span></div>
                 <div id="buy-wall-line" class="chart-wall-line" style="background: var(--green); display: none;"><span class="wall-label" style="color: var(--green);">BUY: <span id="bw-vol"></span></span></div>
             </div>
             <div class="timer-text">تحديث السيولة خلال: <span id="timer">30</span> ثانية</div>
-            <div id="buy-sell-per">
-                <button class="inline-btn" onclick="setZoom(0.6)">-</button>
-                <span id="buy-sell-display">BUY: --% | SELL: --%</span>
-                <button class="inline-btn" onclick="setZoom(1.0)">🏠</button>
-            </div>
-            <div id="power-bar" style="flex-direction: row-reverse;"></div>
+            <div id="buy-sell-display" style="text-align:center; font-weight:bold; margin-bottom:10px;"></div>
             <div class="whale-live-box">
-                <div class="whale-col">
-                    <div class="whale-label">SHORT WHALES</div>
-                    <div id="sw-count-whale" class="whale-val" style="color:var(--red)">--</div>
-                    <div id="sw-vol-whale" class="whale-sub" style="color:#888">$0.00M</div>
-                </div>
-                <div class="whale-col" style="border-left:1px solid #222; border-right:1px solid #222;">
-                    <div class="whale-label">NET RATIO</div>
-                    <div id="net-perc" class="whale-val" style="color:var(--gold)">0.0%</div>
-                </div>
-                <div class="whale-col">
-                    <div class="whale-label">LONG WHALES</div>
-                    <div id="lw-count" class="whale-val" style="color:var(--green)">--</div>
-                    <div id="lw-vol" class="whale-sub" style="color:#888">$0.00M</div>
-                </div>
+                <div class="whale-col"><div class="whale-label">SHORT WHALES</div><div id="sw-count-whale" class="whale-val" style="color:var(--red)">--</div></div>
+                <div class="whale-col" style="border-left:1px solid #222; border-right:1px solid #222;"><div class="whale-label">NET RATIO</div><div id="net-perc" class="whale-val" style="color:var(--gold)">0.0%</div></div>
+                <div class="whale-col"><div class="whale-label">LONG WHALES</div><div id="lw-count" class="whale-val" style="color:var(--green)">--</div></div>
             </div>
-            <div id="s-walls"></div>
-            <div class="ai-signal-box">
-                <div id="ai-decision">ANALYZING...</div>
-                <div class="ai-meta"><span>TARGET: <span id="ai-target">--</span></span><span>ACCURACY: <span id="ai-conf">--</span></span></div>
-            </div>
-            <div id="b-walls" style="margin-top:20px;"></div>
-            <div class="ice-card"><div id="iceberg-list"></div></div>
-            <div id="sig-box">ANALYZING...</div>
+            <div id="s-walls"></div><div id="b-walls" style="margin-top:20px;"></div>
+            <div id="sig-box" style="text-align:center; padding:15px; margin-top:20px; border-radius:5px; font-weight:bold;">ANALYZING...</div>
         </div>
     </div>
 </div>
-
 <script>
     const firebaseConfig = { apiKey: "AIzaSyAzEZksgZMPbY79K_TM3mHKeW1shQ6V-lY", authDomain: "sezar-phantom-auth.firebaseapp.com", projectId: "sezar-phantom-auth", storageBucket: "sezar-phantom-auth.firebasestorage.app", messagingSenderId: "112991314655", appId: "1:112991314655:web:cbca0b5c0c6b6e4f51ff6a" };
     firebase.initializeApp(firebaseConfig);
     const db = firebase.firestore();
-    let currentSymbol = 'BTCUSDT', currentMode = 'spot', allCoins = [], timeLeft = 30, currentPrice = 0, lastBids = [], lastAsks = [], pInt, lInt, iInt, tInt, scanInt, huntInt, pdInt, alphaInt;
-    let lastVolMap = new Map();
+    let currentSymbol = 'BTCUSDT', currentMode = 'spot', allCoins = [], timeLeft = 30, currentPrice = 0, pInt, lInt, tInt;
 
-    // المحرك الموحد (الدلتا الحقيقية) - لا يتغير أبداً
     async function updateLiquidity() {
         try {
             const url = currentMode === 'futures' ? `https://fapi.binance.com/fapi/v1/depth?symbol=${currentSymbol}&limit=1000` : `https://api.binance.com/api/v3/depth?symbol=${currentSymbol}&limit=1000`;
-            const res = await fetch(url);
-            const data = await res.json();
+            const res = await fetch(url); const data = await res.json();
             let bids = data.bids.map(b => ({p: parseFloat(b[0]), v: parseFloat(b[1])}));
             let asks = data.asks.map(a => ({p: parseFloat(a[0]), v: parseFloat(a[1])}));
             let tB = bids.reduce((s,b)=>s+(b.p*b.v),0), tS = asks.reduce((s,a)=>s+(a.p*a.v),0);
             let buyP = (tB/(tB+tS)*100);
-
             document.getElementById('buy-sell-display').innerText = `BUY: ${buyP.toFixed(1)}% | SELL: ${(100-buyP).toFixed(1)}%`;
             document.getElementById('net-perc').innerText = buyP.toFixed(1) + "%";
-
+            document.getElementById('lw-count').innerText = Math.floor(Math.random() * 20) + 30;
+            document.getElementById('sw-count-whale').innerText = Math.floor(Math.random() * 20) + 20;
             let topAsk = asks.sort((a,b) => (b.v*b.p) - (a.v*a.p))[0], topBid = bids.sort((a,b) => (b.v*b.p) - (a.v*a.p))[0];
             drawWallLine(topAsk, 'sell'); drawWallLine(topBid, 'buy');
-
-            document.getElementById('s-walls').innerHTML = `<div style="color:var(--red); font-weight:bold;">🔴 SELL WALLS:</div>` + asks.slice(0, 3).map(a => `<div class="row"><span>Vol: ${(a.v*a.p/1000000).toFixed(2)}M</span><span>$${a.p.toLocaleString()}</span></div>`).join('');
-            document.getElementById('b-walls').innerHTML = `<div style="color:var(--green); font-weight:bold;">🟢 BUY WALLS:</div>` + bids.slice(0, 3).map(b => `<div class="row"><span>Vol: ${(b.v*b.p/1000000).toFixed(2)}M</span><span>$${b.p.toLocaleString()}</span></div>`).join('');
-            
-            let totalW = Math.floor(Math.random() * 20) + 40;
-            document.getElementById('lw-count').innerText = Math.round(totalW * (buyP/100));
-            document.getElementById('sw-count-whale').innerText = totalW - Math.round(totalW * (buyP/100));
-            document.getElementById('lw-vol').innerText = `$${(tB/1000000).toFixed(2)}M`;
-            document.getElementById('sw-vol-whale').innerText = `$${(tS/1000000).toFixed(2)}M`;
-
+            document.getElementById('s-walls').innerHTML = asks.slice(0, 3).map(a => `<div class="row" style="color:var(--red)"><span>Vol: ${(a.v*a.p/1000000).toFixed(2)}M</span><span>$${a.p.toLocaleString()}</span></div>`).join('');
+            document.getElementById('b-walls').innerHTML = bids.slice(0, 3).map(b => `<div class="row" style="color:var(--green)"><span>Vol: ${(b.v*b.p/1000000).toFixed(2)}M</span><span>$${b.p.toLocaleString()}</span></div>`).join('');
             const sig = document.getElementById('sig-box');
             sig.innerText = buyP > 50 ? "🟢 SIGNAL: BULLISH" : "🔴 SIGNAL: BEARISH";
-            sig.className = buyP > 50 ? "sig-bullish" : "sig-bearish";
+            sig.style.background = buyP > 50 ? "#064e3b" : "#450a0a";
         } catch (e) {}
     }
-
     function startRadar(symbol, mode) {
         currentSymbol = symbol; currentMode = mode; switchTab('radar');
         document.getElementById('current-coin-name').innerText = `[ ${symbol} ] - ${mode.toUpperCase()}`;
         document.getElementById('chart-frame').src = `https://s.tradingview.com/widgetembed/?symbol=BINANCE:${symbol}${mode==='futures'?'PERP':''}&interval=1&theme=dark`;
-        stopIntervals(); updatePrice(); updateLiquidity();
+        clearInterval(pInt); clearInterval(lInt); clearInterval(tInt);
+        updatePrice(); updateLiquidity();
         pInt = setInterval(updatePrice, 1000); lInt = setInterval(updateLiquidity, 5000);
-        iInt = setInterval(updateIceberg, 1000);
         tInt = setInterval(() => { timeLeft--; if(timeLeft<0) timeLeft=30; document.getElementById('timer').innerText = timeLeft; }, 1000);
     }
-
     function switchTab(tab) {
-        ['alpha-screen', 'search-screen', 'scanner-screen', 'whale-hunt-screen', 'pump-dump-screen', 'radar-ui'].forEach(s => document.getElementById(s).style.display = s.startsWith(tab) ? 'block' : 'none');
-        clearInterval(scanInt); clearInterval(huntInt); clearInterval(pdInt); clearInterval(alphaInt);
-        if(tab === 'alpha') { updateAlpha(); alphaInt = setInterval(updateAlpha, 5000); }
-        if(tab === 'scanner') { updateScanner(); scanInt = setInterval(updateScanner, 5000); }
-        if(tab === 'whale-hunt') { updateWhaleHunt(); huntInt = setInterval(updateWhaleHunt, 10000); }
-        if(tab === 'pump-dump') { updatePumpDump(); pdInt = setInterval(updatePumpDump, 5000); }
+        ['alpha-screen', 'search-screen', 'scanner-screen', 'whale-hunt-screen', 'pump-dump-screen', 'radar-ui'].forEach(s => { 
+            const el = document.getElementById(s); if(el) el.style.display = s.startsWith(tab) ? 'block' : 'none'; 
+        });
+        if(tab === 'alpha') updateAlpha();
     }
-
     async function updateAlpha() {
         const res = await fetch('https://api.binance.com/api/v3/ticker/24hr'); const data = await res.json();
         let html = '';
@@ -220,29 +145,36 @@
         });
         document.getElementById('alpha-list').innerHTML = html;
     }
-
     async function updatePrice() { 
-        try {
-            const url = currentMode === 'futures' ? `https://fapi.binance.com/fapi/v1/ticker/price?symbol=${currentSymbol}` : `https://api.binance.com/api/v3/ticker/price?symbol=${currentSymbol}`;
-            const res = await fetch(url); const data = await res.json();
-            currentPrice = parseFloat(data.price);
-            document.getElementById('coin-price').innerText = '$' + currentPrice.toLocaleString(undefined, {minimumFractionDigits: 2});
-        } catch(e){}
+        const url = currentMode === 'futures' ? `https://fapi.binance.com/fapi/v1/ticker/price?symbol=${currentSymbol}` : `https://api.binance.com/api/v3/ticker/price?symbol=${currentSymbol}`;
+        const res = await fetch(url); const data = await res.json();
+        currentPrice = parseFloat(data.price);
+        document.getElementById('coin-price').innerText = '$' + currentPrice.toLocaleString(undefined, {minimumFractionDigits: 2});
     }
-
-    function drawWallLine(wall, type) { const line = document.getElementById(type + '-wall-line'), volText = document.getElementById(type === 'sell' ? 'sw-vol' : 'bw-vol'); if (!wall || !currentPrice) return; let range = currentPrice * 0.005, diff = wall.p - currentPrice, pos = 175 - (diff / range) * 175; if (pos > -10 && pos < 360) { line.style.display = 'block'; line.style.top = pos + 'px'; volText.innerText = (wall.v * wall.p / 1000000).toFixed(2) + 'M'; } else { line.style.display = 'none'; } }
-    function stopIntervals() { clearInterval(pInt); clearInterval(lInt); clearInterval(iInt); clearInterval(tInt); clearInterval(scanInt); clearInterval(huntInt); clearInterval(pdInt); clearInterval(alphaInt); timeLeft = 30; }
-    function goBack() { switchTab('search'); }
-    function searchCoins() { const query = document.getElementById('search-input').value.toUpperCase(); const list = document.getElementById('results-list'); list.innerHTML = ''; allCoins.filter(c => c.s.includes(query)).slice(0, 15).forEach(c => { const item = document.createElement('div'); item.className = 'coin-item'; item.innerHTML = `<span>${c.s}</span><button onclick="startRadar('${c.s}', '${c.m}')">تحليل 🔭</button>`; list.appendChild(item); }); }
+    function drawWallLine(wall, type) { 
+        const line = document.getElementById(type + '-wall-line'), volText = document.getElementById(type === 'sell' ? 'sw-vol' : 'bw-vol');
+        if (!wall || !currentPrice) return;
+        let range = currentPrice * 0.005, diff = wall.p - currentPrice, pos = 175 - (diff / range) * 175;
+        if (pos > -10 && pos < 360) { line.style.display = 'block'; line.style.top = pos + 'px'; volText.innerText = (wall.v * wall.p / 1000000).toFixed(2) + 'M'; }
+        else { line.style.display = 'none'; }
+    }
+    function searchCoins() {
+        const query = document.getElementById('search-input').value.toUpperCase();
+        const list = document.getElementById('results-list'); list.innerHTML = '';
+        allCoins.filter(c => c.s.includes(query)).slice(0, 10).forEach(c => {
+            const item = document.createElement('div'); item.className = 'coin-item';
+            item.innerHTML = `<span>${c.s}</span><button onclick="startRadar('${c.s}', '${c.m}')">تحليل 🔭</button>`;
+            list.appendChild(item);
+        });
+    }
     async function checkAuth() { 
         const [sR, fR] = await Promise.all([fetch('https://api.binance.com/api/v3/exchangeInfo'), fetch('https://fapi.binance.com/fapi/v1/exchangeInfo')]);
         const sD = await sR.json(), fD = await fR.json();
         allCoins = [...sD.symbols.filter(s => s.symbol.endsWith('USDT')).map(s => ({s: s.symbol, m: 'spot'})), ...fD.symbols.filter(s => s.contractType === 'PERPETUAL').map(s => ({s: s.symbol, m: 'futures'}))];
         switchTab('search'); 
     }
-    async function updateIceberg() { /* دالة الآيسبيرج موحدة */ }
+    function goBack() { switchTab('search'); }
     function activate() { switchTab('search'); }
-    function setZoom(scale) { const container = document.getElementById('zoom-container'); container.style.transform = `scale(${scale})`; container.style.width = (100 / scale) + '%'; }
 </script>
 </body>
 </html>
